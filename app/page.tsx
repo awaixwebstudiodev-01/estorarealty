@@ -147,17 +147,17 @@ const filteredProperties = properties.filter((property) => {
 
           <div className="mt-16 grid max-w-md grid-cols-3 border-t border-[#252722]/15 pt-7">
             <div>
-              <p className="font-serif text-3xl">250<span className="text-[#a88a58]">+</span></p>
-              <p className="mt-2 text-[9px] tracking-[0.12em] text-[#77766f]">PROPERTIES</p>
-            </div>
+  <p className="font-serif text-3xl">03</p>
+  <p className="mt-2 text-[9px] tracking-[0.12em] text-[#77766f]">SAMPLE LISTINGS</p>
+</div>
             <div>
-              <p className="font-serif text-3xl">18</p>
-              <p className="mt-2 text-[9px] tracking-[0.12em] text-[#77766f]">LOCATIONS</p>
-            </div>
+  <p className="font-serif text-3xl">01</p>
+  <p className="mt-2 text-[9px] tracking-[0.12em] text-[#77766f]">DUBAI MARKET</p>
+</div>
             <div>
-              <p className="font-serif text-3xl">12<span className="text-[#a88a58]">+</span></p>
-              <p className="mt-2 text-[9px] tracking-[0.12em] text-[#77766f]">YEARS EXPERIENCE</p>
-            </div>
+  <p className="font-serif text-3xl">03</p>
+  <p className="mt-2 text-[9px] tracking-[0.12em] text-[#77766f]">SAMPLE PROPERTIES</p>
+</div>
           </div>
         </div>
 

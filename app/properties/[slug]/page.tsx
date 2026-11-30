@@ -19,7 +19,7 @@ const properties: Record<string, Property> = {
     price: "AED 12,500,000",
     beds: "4 Bedrooms",
     baths: "5 Bathrooms",
-    area: "3,200 sq.ft.",
+    area: "4,200 sqft",
     tag: "EXCLUSIVE",
     image: "https://images.unsplash.com/photo-1613490493576-7fde63acd811?w=1800",
     description:
